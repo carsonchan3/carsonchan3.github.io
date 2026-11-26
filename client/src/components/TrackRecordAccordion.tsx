@@ -18,7 +18,7 @@ export default function TrackRecordAccordion({ language }: { language: WebsiteLa
           <li
             key={milestone.id}
             data-open={open}
-            className={`group relative overflow-hidden rounded-lg border bg-[#0D1E29] transition-[flex-grow,height,border-color] duration-500 ease-out motion-reduce:transition-none md:h-auto md:min-w-0 md:basis-0 ${open ? "h-80 border-accent/60 md:grow-[6]" : "h-[4.5rem] border-white/10 md:grow"}`}
+            className={`group relative overflow-hidden rounded-lg border bg-[#0D1E29] transition-[flex-grow,height,border-color] duration-500 ease-out motion-reduce:transition-none md:h-auto md:min-w-0 md:basis-0 ${open ? "h-80 border-accent/60 md:grow-[8]" : "h-[4.5rem] border-white/10 md:grow"}`}
             onMouseEnter={() => setActive(index)}
           >
             <img src={milestone.image} alt="" loading="lazy" decoding="async" className={`absolute inset-0 h-full w-full object-cover transition duration-500 motion-reduce:transition-none ${open ? "scale-100 opacity-90" : "scale-105 opacity-45 group-hover:opacity-60"}`} style={{ objectPosition: milestone.imagePosition ?? "center" }} />
@@ -32,7 +32,7 @@ export default function TrackRecordAccordion({ language }: { language: WebsiteLa
             >
               {/* Collapsed: a row on phones, a narrow column with vertical text on desktop. */}
               <span className={`flex items-center gap-3 px-4 py-3 transition-opacity duration-300 md:h-full md:flex-col md:items-center md:justify-between md:px-0 md:py-5 ${open ? "pointer-events-none opacity-0" : "opacity-100"}`} aria-hidden={open}>
-                <span className="shrink-0 font-mono text-xs font-semibold tracking-[0.12em] text-accent md:text-[11px]">{zh ? milestone.id.slice(0, 7).replace("-", ".") : milestone.date.en}</span>
+                <span className="shrink-0 font-mono text-xs font-semibold tracking-[0.12em] text-accent md:text-[11px]"><span className="md:hidden">{milestone.date[language]}</span><span className="hidden md:inline">{milestone.id.slice(0, 7).replace("-", ".")}</span></span>
                 {/* English reads bottom-to-top; Chinese stays upright, top-to-bottom. */}
                 <span className={`truncate text-sm font-semibold text-white md:max-h-[19rem] md:overflow-hidden md:text-ellipsis md:whitespace-nowrap md:[writing-mode:vertical-rl] ${zh ? "" : "md:rotate-180"}`}>{milestone.title[language]}</span>
               </span>

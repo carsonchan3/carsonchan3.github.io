@@ -47,6 +47,13 @@ export const trackRecordMilestones: readonly TrackRecordMilestone[] = [
     image: "/media/track-record-2024-12-fai-hk-international_b3cb301b.jpg",
   },
   {
+    id: "2024-07-hkdsa-helper",
+    date: { en: "Jul 2024", "zh-Hant": "2024 年 7 月" },
+    title: { en: "HKDSA event support", "zh-Hant": "協助總會賽事" },
+    detail: { en: "Helping the Hong Kong Drone Sports Association run its drone soccer event.", "zh-Hant": "協助中國香港無人機運動總會舉辦無人機足球活動。" },
+    image: "/media/track-record-2024-07-hkdsa-helper_d6e57368.jpg",
+  },
+  {
     id: "2024-05-fida-world-third",
     date: { en: "May 2024", "zh-Hant": "2024 年 5 月" },
     title: { en: "FIDA World Championship · 3rd", "zh-Hant": "FIDA 世界錦標賽 · 季軍" },
@@ -60,6 +67,20 @@ export const trackRecordMilestones: readonly TrackRecordMilestone[] = [
     title: { en: "FIDA friendly · Team Hong Kong", "zh-Hant": "FIDA 友誼賽 · 香港隊" },
     detail: { en: "Representing Team Hong Kong at a FIDA drone soccer friendly.", "zh-Hant": "代表香港隊出戰 FIDA 無人機足球友誼賽。" },
     image: "/media/track-record-2024-02-fida-friendly_16c4cd64.jpg",
+  },
+  {
+    id: "2023-12-eastern-district-association",
+    date: { en: "Dec 2023", "zh-Hant": "2023 年 12 月" },
+    title: { en: "Eastern District Drone Association", "zh-Hant": "東區無人機協會" },
+    detail: { en: "First meeting with Mr Lee Tak Kun of the Eastern District Drone Association, the start of a lasting partnership.", "zh-Hant": "與中國香港東區無人機協會 Lee Tak Kun 先生首次會面，開展長期合作。" },
+    image: "/media/track-record-2023-12-eastern-district-association_512c3efa.jpg",
+  },
+  {
+    id: "2023-11-hkust-training",
+    date: { en: "Nov 2023", "zh-Hant": "2023 年 11 月" },
+    title: { en: "HKUST robotics team training", "zh-Hant": "科大機械人隊訓練" },
+    detail: { en: "A drone training session with the HKUST robotics team.", "zh-Hant": "與香港科技大學機械人隊進行無人機訓練。" },
+    image: "/media/track-record-2023-11-hkust-training_3cfc52e8.jpg",
   },
   {
     id: "2023-10-fai-world-team-hk",
