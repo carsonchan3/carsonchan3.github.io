@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import ScoreboardPromo from "@/components/ScoreboardPromo";
 import LogoCarousel from "@/components/LogoCarousel";
+import TrackRecordAccordion from "@/components/TrackRecordAccordion";
 import LanguageToggle from "@/components/LanguageToggle";
 import { headerLogoSrc, mobileHeaderLogoScaleClass } from "@/lib/brandAssets";
 import { siteNavigation } from "@/lib/siteNavigation";
@@ -148,6 +149,16 @@ export default function Home() {
               ))}
             </div>
             <ScoreboardPromo className="mt-6" />
+          </div>
+        </section>
+
+        <section id="track-record" aria-labelledby="track-record-title" className="velocity-section scroll-mt-16 bg-[var(--ink)]">
+          <div className="container">
+            <div data-reveal className="reveal-up mb-10 grid gap-6 lg:grid-cols-[28%_1fr] lg:items-end">
+              <p className="vli-section-label">{language === "zh-Hant" ? "往績" : "Track record"}</p>
+              <div><h2 id="track-record-title" className="velocity-headline mb-5 text-white">{language === "zh-Hant" ? "由世界錦標賽到學校禮堂。" : "From world championships to school halls."}</h2><p className="velocity-body max-w-2xl">{language === "zh-Hant" ? "自 2023 年起，VLI 團隊代表香港出賽、贏得公開賽冠軍，並為學校及協會擔任教練。" : "Since 2023 the VLI team has competed for Hong Kong, won open competitions and coached school and association teams."}</p></div>
+            </div>
+            <div data-reveal className="reveal-up" style={{ transitionDelay: "100ms" }}><TrackRecordAccordion language={language} /></div>
           </div>
         </section>
 
