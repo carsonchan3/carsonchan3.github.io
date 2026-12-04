@@ -123,7 +123,7 @@ export default function Scoreboard() {
             <p className="mb-3 rounded-md border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm leading-6 text-amber-100 lg:hidden">{copy.phoneNotice}</p>
             <p className="mb-3 hidden items-center gap-2 text-sm text-white/55 lg:flex"><Keyboard size={16} className="text-accent" aria-hidden="true" />{copy.focusTip}</p>
             <div className="overflow-hidden rounded-xl border border-accent/30 bg-[#0A1116] shadow-[0_24px_70px_rgba(14,166,157,0.12)]">
-              <iframe data-testid="scoreboard-console" src={consoleSrc} title={copy.frameTitle} allow="fullscreen; autoplay" className="block h-[calc(100svh-5rem)] min-h-[720px] w-full border-0" />
+              <iframe data-testid="scoreboard-console" src={consoleSrc} title={copy.frameTitle} allow="fullscreen; autoplay; camera" className="block h-[calc(100svh-5rem)] min-h-[720px] w-full border-0" />
             </div>
           </div>
         </section>
